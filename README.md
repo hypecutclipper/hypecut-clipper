@@ -14,10 +14,12 @@ Ve a [Releases](../../releases/latest) y descarga **HypeCut-Setup.exe** (Windows
 | Clips por vídeo | hasta 5 | hasta 50 |
 | Calidad | 720p, 30 fps | hasta 4K, 60 fps |
 | Marca de agua | Sí | No |
-| IA para elegir los mejores momentos | No | Sí |
+| IA para elegir los mejores momentos y escribir títulos | No | Sí (con tu propia clave de API de Anthropic) |
 | Logo propio | No | Sí |
 
 La versión Pro se activa con una clave de licencia desde la propia app.
+
+La IA usa tu propia clave de API de Anthropic, que tiene un coste de uso aparte y no está incluida en la suscripción. Sin ella, HypeCut Pro funciona igualmente, sin la selección ni los títulos con IA.
 
 ## Más información
 
