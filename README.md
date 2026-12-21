@@ -1,26 +1,29 @@
 # HypeCut Clipper
 
-Convierte vídeos largos y directos en clips verticales listos para TikTok, Reels y Shorts, con subtítulos y reencuadre automáticos.
+Convierte directos y vídeos largos en clips verticales listos para TikTok, Reels y Shorts, con subtítulos automáticos y encuadre inteligente. Todo se ejecuta en tu propio PC.
 
-## Descargar
+**Descarga:** baja `HypeCut-Setup.exe` desde [Releases](../../releases/latest). Funciona en Windows 10 y 11; el instalador prepara todo lo necesario.
 
-Ve a [Releases](../../releases/latest) y descarga **HypeCut-Setup.exe** (Windows 10/11). El instalador prepara todo lo necesario.
+## Planes
 
-## Versiones
-
-| | Gratuita | Pro (29 €/mes) |
+| | Gratis | Pro (29 €/mes) |
 |---|---|---|
-| Vídeos | 10 al día | Ilimitados |
-| Clips por vídeo | hasta 5 | hasta 50 |
-| Calidad | 720p, 30 fps | hasta 4K, 60 fps |
-| Marca de agua | Sí | No |
-| IA para elegir los mejores momentos y escribir títulos | No | Sí (con tu propia clave de API de Anthropic) |
-| Logo propio | No | Sí |
+| Streams al día | 3 | los que quieras |
+| Clips | hasta 5 por stream | 60 al día en total, tú eliges cuántos por vídeo |
+| Resolución | hasta 720p | hasta 4K |
+| Fps | 30 | 60 |
+| H.265 / HEVC | no | sí |
+| IA: elige momentos y escribe títulos | no | sí |
+| Tu logo y tu marca | no | sí |
+| Marca de agua de HypeCut | sí | no |
 
-La versión Pro se activa con una clave de licencia desde la propia app.
+El contador diario se reinicia a las 00:00. Hay también una edición **Full**, sin límites diarios, que se entrega con las mentorías y el software completo.
 
-La IA usa tu propia clave de API de Anthropic, que tiene un coste de uso aparte y no está incluida en la suscripción. Sin ella, HypeCut Pro funciona igualmente, sin la selección ni los títulos con IA.
+- **Pro:** suscripción mensual en [este enlace](https://buy.stripe.com/00wfZi8078uD2bfezLdwc07). Después de pagar recibes tu clave de licencia y la pegas en la app, en *Licencia*.
+- **IA:** las funciones de IA usan tu propia clave de API de Anthropic, que tiene un coste de uso aparte. Sin ella, HypeCut funciona igual, solo sin esas funciones.
 
 ## Más información
 
-Página oficial: https://claude.ai/artifact/BBLRbuyBPs9CsWhqmSmZoS
+Mentoría, paquetes y demo en vídeo: https://claude.ai/artifact/BBLRbuyBPs9CsWhqmSmZoS
+
+Licencia personal: para tu uso, sin reventa. Los componentes de terceros tienen sus propias licencias.
