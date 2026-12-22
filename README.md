@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://r0drx69.github.io/hypecut-clipper/"><img src="img/portada.jpg" alt="HypeCut: el planeta del ecosistema" width="820"></a>
+  <a href="https://hypecutclipper.github.io/"><img src="img/portada.jpg" alt="HypeCut: el planeta del ecosistema" width="820"></a>
 </p>
 
 <h1 align="center">HypeCut Clipper</h1>
@@ -8,13 +8,13 @@
 
 <p align="center">
   <a href="https://github.com/R0drx69/hypecut-clipper/releases/latest/download/HypeCut-Setup.exe"><b>⬇️ Descargar gratis para Windows</b></a>
-  &nbsp;·&nbsp; <a href="https://r0drx69.github.io/hypecut-clipper/">Web</a>
-  &nbsp;·&nbsp; <a href="https://r0drx69.github.io/hypecut-clipper/#demo">Ver el demo</a>
+  &nbsp;·&nbsp; <a href="https://hypecutclipper.github.io/">Web</a>
+  &nbsp;·&nbsp; <a href="https://hypecutclipper.github.io/#demo">Ver el demo</a>
   &nbsp;·&nbsp; <a href="https://chat.whatsapp.com/ERbzvCINaPuE08GSLVV9PH">Comunidad de WhatsApp</a>
 </p>
 
 <p align="center">
-  <a href="https://r0drx69.github.io/hypecut-clipper/#demo"><img src="img/demo.jpg" alt="De un vídeo largo a un clip vertical" width="820"></a>
+  <a href="https://hypecutclipper.github.io/#demo"><img src="img/demo.jpg" alt="De un vídeo largo a un clip vertical" width="820"></a>
 </p>
 
 ## Cómo se instala
@@ -46,7 +46,7 @@ El contador diario se reinicia a las 00:00.
 
 ## ¿Lo quieres instalado y con mentoría?
 
-Hay paquetes con instalación y clases, y el ecosistema completo que publica por ti: [míralos en la web](https://r0drx69.github.io/hypecut-clipper/#paquetes).
+Hay paquetes con instalación y clases, y el ecosistema completo que publica por ti: [míralos en la web](https://hypecutclipper.github.io/#paquetes).
 
 ## Ayuda
 
