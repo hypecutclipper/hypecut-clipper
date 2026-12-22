@@ -7,7 +7,7 @@
 <p align="center">Convierte directos y vídeos largos en clips verticales para TikTok, Reels y Shorts.<br>Subtítulos automáticos, encuadre vertical y todo en tu propio PC.</p>
 
 <p align="center">
-  <a href="https://github.com/R0drx69/hypecut-clipper/releases/latest/download/HypeCut-Setup.exe"><b>⬇️ Descargar gratis para Windows</b></a>
+  <a href="https://github.com/hypecutclipper/hypecut-clipper/releases/latest/download/HypeCut-Setup.exe"><b>⬇️ Descargar gratis para Windows</b></a>
   &nbsp;·&nbsp; <a href="https://hypecutclipper.github.io/">Web</a>
   &nbsp;·&nbsp; <a href="https://hypecutclipper.github.io/#demo">Ver el demo</a>
   &nbsp;·&nbsp; <a href="https://chat.whatsapp.com/ERbzvCINaPuE08GSLVV9PH">Comunidad de WhatsApp</a>
@@ -19,13 +19,13 @@
 
 ## Cómo se instala
 
-1. Descarga [`HypeCut-Setup.exe`](https://github.com/R0drx69/hypecut-clipper/releases/latest/download/HypeCut-Setup.exe) y ábrelo.
+1. Descarga [`HypeCut-Setup.exe`](https://github.com/hypecutclipper/hypecut-clipper/releases/latest/download/HypeCut-Setup.exe) y ábrelo.
 2. El instalador prepara lo que necesita (Python, FFmpeg y librerías). Tarda varios minutos y hace falta internet.
 3. Abre HypeCut desde el escritorio, pega el enlace de tu directo o elige un vídeo de tu PC.
 
 **Requisitos:** Windows 10 u 11. Con tarjeta gráfica NVIDIA va mucho más rápido; sin ella también funciona.
 
-> **¿Windows avisa de «editor desconocido»?** Es una app nueva y todavía no lleva firma digital. Descárgala solo desde aquí y, si quieres comprobar el archivo, compara su huella SHA-256 con la que aparece en [la última versión](https://github.com/R0drx69/hypecut-clipper/releases/latest): `Get-FileHash HypeCut-Setup.exe`
+> **¿Windows avisa de «editor desconocido»?** Es una app nueva y todavía no lleva firma digital. Descárgala solo desde aquí y, si quieres comprobar el archivo, compara su huella SHA-256 con la que aparece en [la última versión](https://github.com/hypecutclipper/hypecut-clipper/releases/latest): `Get-FileHash HypeCut-Setup.exe`
 
 ## Planes
 
@@ -50,6 +50,6 @@ Hay paquetes con instalación y clases, y el ecosistema completo que publica por
 
 ## Ayuda
 
-¿Algo falla? [Abre un aviso aquí](https://github.com/R0drx69/hypecut-clipper/issues) o escribe por [WhatsApp](https://wa.me/353831462111).
+¿Algo falla? [Abre un aviso aquí](https://github.com/hypecutclipper/hypecut-clipper/issues) o escribe por [WhatsApp](https://wa.me/353831462111).
 
 Usa solo contenido tuyo o que tengas permiso para recortar. Licencia personal: para tu uso, sin reventa. Los componentes de terceros tienen sus propias licencias.
